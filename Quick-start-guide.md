@@ -1,4 +1,3 @@
-# Quick-start guide
 
 Here are a few steps which can help you quickly get started with the code:
 
