@@ -1,6 +1,6 @@
 ## Welcome to the **CFTRimg** wiki!
 
-This code has been created to process fluorescence images of cells transfected with the CFTR protein. The code has two functions with relies on the analysis of two different kinds of images:
+This code has been created to process fluorescence images of cells transfected with the CFTR protein. The code has two functions which relies on the analysis of two different kinds of images:
 
 1. The localisation of CFTR with respect to the cell membrane and,  
 2. The ability of the CFTR protein to open.
